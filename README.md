@@ -1,40 +1,117 @@
-# Aashish Chaudhary — MERN Stack Developer Portfolio
+# 💼 Aashish Chaudhary - Developer Portfolio
 
-A premium, animated, fully responsive personal portfolio built with React, Vite, Tailwind CSS v4, and Framer Motion.
+A modern, responsive, and animated personal portfolio built to showcase my skills, projects, and journey as a MERN Stack Developer. Designed with a clean UI, smooth animations, and an engaging user experience.
 
-## Getting started
+## 🚀 Live Demo
+I'll update after deploy.
+
+---
+
+## 📖 About
+
+This portfolio highlights my technical skills, featured projects, education, and contact information. It is designed to provide recruiters and potential employers with a quick overview of my work and capabilities as a web developer.
+
+---
+
+## ✨ Features
+
+- 🎨 Modern and colorful UI
+- 📱 Fully responsive design
+- ⚡ Smooth animations with Framer Motion
+- 🌙 Dark mode interface
+- 👨‍💻 About Me section
+- 🛠️ Skills showcase
+- 📂 Featured projects
+- 📜 Education & Experience
+- 📧 Contact form
+- 🔗 Social media links
+- 🚀 Optimized for performance
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- Framer Motion
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📂 Project Structure
+
+```
+portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── data/
+│   ├── hooks/
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd YOUR_REPOSITORY
+```
+
+Install dependencies:
 
 ```bash
 npm install
-npm run dev       # local dev server
-npm run build      # production build to dist/
 ```
 
-## Customize
+Run the development server:
 
-- **Content**: edit the files in `src/data/` — `skills.js`, `projects.js`, `experience.js`, `services.js`, `nav.js`.
-- **Colors / fonts**: design tokens live in `src/index.css` under `@theme` (dark) and `[data-theme='light']` (light mode overrides).
-- **Resume**: replace `public/resume.pdf.txt` with a real `public/resume.pdf` — the Hero "Download Resume" button already links to `/resume.pdf`.
-- **Contact form (EmailJS)**: open `src/components/Contact/Contact.jsx` and set `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`, and `EMAILJS_PUBLIC_KEY` from your EmailJS account. Until you do, the form simulates a successful send so you can review the UI.
-- **Socials**: update the GitHub/LinkedIn/email links in `Hero.jsx`, `Contact.jsx`, and `Footer.jsx`.
-- **Avatar**: `TechOrbit.jsx` currently renders initials in a glass circle — swap in a real photo by replacing that div with an `<img>`.
-
-## Structure
-
-```
-src/
-├── components/
-│   ├── Navbar, Hero, About, Skills, Projects,
-│   │   Experience, Services, Achievements, Contact, Footer
-│   └── UI/            shared primitives (buttons, cards, background, loader…)
-├── data/               content as plain JS objects/arrays
-├── hooks/              scroll progress, active section, count-up, media query
-├── App.jsx
-└── main.jsx
+```bash
+npm run dev
 ```
 
-## Notes
+Build for production:
 
-- Dark mode is default; the sun/moon icon in the navbar toggles light mode.
-- Respects `prefers-reduced-motion` (cursor glow and most animations disable automatically).
-- Three.js/React Three Fiber was left out to keep the bundle lean — the animated gradient + grid background delivers a similar depth without the extra dependency. Happy to add it if you want a literal 3D scene.
+```bash
+npm run build
+```
+
+---
+
+## 📬 Contact
+
+**Aashish Chaudhary**
+
+- 📧 Email: tharuaashish0123@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/chaudharyaashish/
+- 🐙 GitHub: https://github.com/AashishhChau/
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you like this project, consider giving it a star!
